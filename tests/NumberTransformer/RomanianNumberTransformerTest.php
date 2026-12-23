@@ -67,6 +67,7 @@ class RomanianNumberTransformerTest extends NumberTransformerTestCase
             [7232, 'șapte mii două sute treizeci și doi'],
             [8569, 'opt mii cinci sute șaizeci și nouă'],
             [9539, 'nouă mii cinci sute treizeci și nouă'],
+            [-1, 'minus unu'],
             [-5, 'minus cinci'],
             [-1000, 'minus una mie'],
             [-9539, 'minus nouă mii cinci sute treizeci și nouă'],
