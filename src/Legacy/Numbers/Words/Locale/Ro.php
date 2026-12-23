@@ -190,7 +190,7 @@ class Ro extends Words
 
         // One is a special case
         if ($num === 1) {
-            $ret = $this->getNumberInflectionForGender(Dictionary::$numbers[1], $noun);
+            $ret .= $this->getNumberInflectionForGender(Dictionary::$numbers[1], $noun);
             if ($noun[2] !== Gender::GENDER_ABSTRACT) {
                 $ret .= Dictionary::$wordSeparator . $this->getNounDeclensionForNumber('o', $noun);
             }
